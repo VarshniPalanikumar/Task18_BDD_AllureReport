@@ -1,0 +1,5 @@
+selenium
+pytest
+pytest-bdd
+allure-pytest
+webdriver-manager
